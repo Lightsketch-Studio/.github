@@ -5,7 +5,7 @@
 <h1 align="center">Lightsketch Studio</h1>
 
 <p align="center">
-  A 2D light simulator to explore, create and learn.<br />
+  A 2D light simulator to explore, learn and create.<br />
   <a href="https://lightsketch.studio/">Website</a> ·
   <a href="https://app.lightsketch.studio/">Open the editor</a>
 </p>
